@@ -1,0 +1,2 @@
+- [x] `MedicanaSlashes` widget'ını güncelle [lib/widgets/medicana_slashes.dart](file:///C:/Users/betul.soylek/StudioProjects/medicana_new_design/lib/widgets/medicana_slashes.dart)
+- [x] Görünümü doğrula (Kod üzerinden kontrol)
